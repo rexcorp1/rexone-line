@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example # Jika lo punya file contoh .env
+
+# Database
+*.sqlite3
+*.db
+
+# FastAPI/Uvicorn specific
+.uvicorn.log
+
+# Operating System files
+.DS_Store
+Thumbs.db

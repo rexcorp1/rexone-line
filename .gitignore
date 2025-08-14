@@ -1,0 +1,25 @@
+# Frontend (React) dependencies
+/node_modules/
+/dist/
+/.env.local
+/npm-debug.log*
+/yarn-error.log*
+
+# Backend (Python) dependencies
+/backend/venv/
+/backend/__pycache__/
+/backend/*.pyc
+/backend/.env
+
+# General Project Files
+.DS_Store
+.vscode/
+.idea/
+.env
+
+# Logs and other generated files
+logs/
+*.log
+.uvicorn.log
+*.sqlite3
+*.db
